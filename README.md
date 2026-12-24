@@ -1,3 +1,3 @@
 # Para-la-Princesa
 espero sea de tu gusto y agrado<3
-<img width="600" height="600" alt="Para-la-Princesa-QR" src="https://github.com/user-attachments/assets/5add27ea-a0c2-4514-b574-37221ea4a1b6" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/59ac68c3-1bd2-440c-9be6-80555dff417c" />
